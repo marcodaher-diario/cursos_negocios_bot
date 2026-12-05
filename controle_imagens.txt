@@ -33,3 +33,4 @@
 2026-11-28|negócios digitais|https://images.pexels.com/photos/38041486/pexels-photo-38041486.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-03|renda extra|https://images.pexels.com/photos/7195114/pexels-photo-7195114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-05|negócios digitais|https://images.pexels.com/photos/1229864/pexels-photo-1229864.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-12-05|cursos e capacitação|https://images.pexels.com/photos/17713789/pexels-photo-17713789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
