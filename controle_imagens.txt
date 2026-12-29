@@ -51,3 +51,4 @@
 2026-12-27|renda extra|https://images.pexels.com/photos/5926462/pexels-photo-5926462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-29|renda extra|https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-29|negócios digitais|https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-12-29|cursos e capacitação|https://images.pexels.com/photos/67112/pexels-photo-67112.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
